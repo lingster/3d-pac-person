@@ -33,3 +33,4 @@ know what the max output limit is. easily fixed in opencode.json:
     },
 ```
 
+Just to give the model a helping hand, I've setup pacman folder to be initialised with a blank sveltekit project. 
